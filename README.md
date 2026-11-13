@@ -100,3 +100,7 @@ A strong next step is deploying this architecture to AWS:
 - GitHub Actions for CI/CD
 
 That extension turns the project into a cloud/data-engineering portfolio piece without changing its central RAG workflow.
+
+## License
+
+Code is released under the [MIT License](LICENSE). Data from outside sources keeps its original terms.
