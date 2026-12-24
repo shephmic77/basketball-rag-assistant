@@ -2,6 +2,8 @@
 
 An independent portfolio project demonstrating an end-to-end retrieval-augmented generation (RAG) application for basketball statistics.
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=rag)
+
 ## Important provenance note
 
 This repository was created as a new, independent project. It intentionally does **not** contain private internship-assessment data, assessment prompts, submission materials, proprietary starter files, organization branding, or source code copied from a private assessment.
